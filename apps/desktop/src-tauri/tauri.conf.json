@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "BandForge",
+  "identifier": "com.bandforge.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm dev:web",
+    "beforeBuildCommand": "pnpm build",
+    "devUrl": "http://127.0.0.1:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "BandForge",
+        "width": 1120,
+        "height": 720,
+        "minWidth": 560,
+        "minHeight": 400
+      }
+    ]
+  },
+  "bundle": { "active": false }
+}

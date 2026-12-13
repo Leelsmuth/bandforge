@@ -1,0 +1,15 @@
+[package]
+name = "bandforge"
+version.workspace = true
+edition.workspace = true
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+bandforge-engine = { path = "../../../crates/engine" }
+serde = { version = "1", features = ["derive"] }
+tauri = "2"
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]

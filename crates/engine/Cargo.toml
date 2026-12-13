@@ -1,0 +1,4 @@
+[package]
+name = "bandforge-engine"
+version.workspace = true
+edition.workspace = true

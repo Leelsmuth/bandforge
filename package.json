@@ -1,0 +1,13 @@
+{
+  "name": "bandforge",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "pnpm --filter @bandforge/desktop dev",
+    "dev:web": "pnpm --filter @bandforge/desktop dev:web",
+    "build": "pnpm --filter @bandforge/desktop build",
+    "build:desktop": "pnpm build && cargo build --locked --release -p bandforge --features custom-protocol",
+    "typecheck": "pnpm --filter @bandforge/desktop typecheck",
+    "test": "cargo test -p bandforge-engine"
+  }
+}
